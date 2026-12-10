@@ -378,6 +378,22 @@ Identificación de regiones parciales asociadas a surfactina.
 Evidencia de la necesidad de ampliar el panel taxonómico y mejorar el tratamiento de BGCs fragmentados.
 
 
+### Informes de validación
+
+Los siguientes informes fueron generados mediante BioBacillus v1.2.0 experimental, utilizando la modalidad rápida de ARTS y el enfoque biotecnológico ALL.
+
+| Cepa | Artículo de referencia | Informe PDF | Informe HTML |
+|---|---|---|---|
+| *Bacillus velezensis* DMW1 | [Yu et al. (2023)](https://doi.org/10.1128/spectrum.00038-23) | [Consultar PDF](examples/DMW1/Reporte_BioBacillus_DMW1.pdf) | [Consultar HTML](examples/DMW1/Reporte_BioBacillus_DMW1.html) |
+| *Bacillus velezensis* FZB42 | [Fan et al. (2018)](https://doi.org/10.3389/fmicb.2018.02491) | [Consultar PDF](examples/FZB42/Reporte_BioBacillus_FZB42.pdf) | [Consultar HTML](examples/FZB42/Reporte_BioBacillus_FZB42.html) |
+| *Bacillus subtilis* A1 | [Olanrewaju et al. (2021)](https://doi.org/10.1007/s12010-021-03660-3) | [Consultar PDF](examples/A1/Reporte_BioBacillus_A1.pdf) | [Consultar HTML](examples/A1/Reporte_BioBacillus_A1.html) |
+
+Los informes incluyen la caracterización genómica, comparación taxonómica, arquitectura de regiones biosintéticas, coincidencias MIBiG, clasificación BiG-SCAPE, evidencias ARTS e interpretación del potencial biotecnológico.
+
+Para visualizar los informes HTML de forma interactiva, se recomienda descargarlos y abrirlos en un navegador web con conexión a Internet.
+
+Los informes se conservan tal como fueron generados por el programa, sin modificaciones posteriores, con el propósito de garantizar la trazabilidad de la evaluación preliminar.
+
 ## 11. Estructura del repositorio
 text
 BioBacillus/
