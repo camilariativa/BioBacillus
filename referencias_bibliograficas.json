@@ -1,0 +1,42 @@
+{
+  "FAN2018": {
+    "citation": "Fan et al. (2018). Bacillus velezensis FZB42 in 2018: The Gram-Positive Model Strain for Plant Growth Promotion and Biocontrol. Frontiers in Microbiology, 9, 2491.",
+    "url": "https://doi.org/10.3389/fmicb.2018.02491",
+    "scope": "Revisión sobre metabolitos, antagonismo, hierro y respuesta vegetal en bacilos asociados a plantas."
+  },
+  "SURF2022": {
+    "citation": "Induction of Systemic Resistance in Maize and Antibiofilm Activity of Surfactin From Bacillus velezensis MS20 (2022).",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35615505/",
+    "scope": "Estudio de surfactina y respuesta vegetal en MS20, no en la cepa consultada."
+  },
+  "BAC2022": {
+    "citation": "Biosynthesis, Molecular Regulation, and Application of Bacilysin Produced by Bacillus Species (2022). Metabolites, 12, 397.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35629901/",
+    "scope": "Revisión de actividad antimicrobiana y blanco bioquímico."
+  },
+  "SCHOLZ2014": {
+    "citation": "Scholz et al. (2014). Amylocyclicin, a Novel Circular Bacteriocin Produced by Bacillus amyloliquefaciens FZB42. Journal of Bacteriology.",
+    "url": "https://doi.org/10.1128/JB.01474-14",
+    "scope": "Caracterización de una bacteriocina circular en FZB42."
+  },
+  "STEIN2002": {
+    "citation": "Two Different Lantibiotic-Like Peptides Originate from the Ericin Gene Cluster of Bacillus subtilis A1/3 (2002). Journal of Bacteriology, 184, 1703–1711.",
+    "url": "https://doi.org/10.1128/JB.184.6.1703-1711.2002",
+    "scope": "Actividad antibacteriana de ericina S y subtilina."
+  },
+  "ENT2011": {
+    "citation": "Entianin, a Novel Subtilin-Like Lantibiotic from Bacillus subtilis subsp. spizizenii DSM 15029T with High Antimicrobial Activity (2011). Applied and Environmental Microbiology.",
+    "url": "https://doi.org/10.1128/AEM.01962-10",
+    "scope": "Actividad antibacteriana de entianina."
+  },
+  "KCB": {
+    "citation": "antiSMASH Documentation: ClusterBlast (KnownClusterBlast).",
+    "url": "https://docs.antismash.secondarymetabolites.org/modules/clusterblast/",
+    "scope": "Interpretación de la cobertura de genes y limitaciones de inferencia de productos."
+  },
+  "YU2023": {
+    "citation": "Yu et al. (2023). Profiling of Antimicrobial Metabolites Synthesized by the Endophytic and Genetically Amenable Biocontrol Strain Bacillus velezensis DMW1. Microbiology Spectrum.",
+    "url": "https://doi.org/10.1128/spectrum.00038-23",
+    "scope": "Referencia externa para validar DMW1; no alimenta las predicciones automáticas."
+  }
+}

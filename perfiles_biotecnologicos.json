@@ -1,0 +1,62 @@
+{
+  "version": "1.0.0",
+  "rules": {
+    "min_similarity_pct": 70,
+    "max_rank": 5,
+    "require_region_status": "con_coincidencias",
+    "require_class_match": true,
+    "note": "Filtro operativo conservador, no umbral de eficacia ni identidad química. Cada región cuenta una vez por aplicación."
+  },
+  "functions": {
+    "antifungico": "Antagonismo fúngico",
+    "antibacteriano": "Antagonismo bacteriano",
+    "respuesta_vegetal": "Señalización / respuesta vegetal",
+    "hierro": "Captación de hierro",
+    "superficie": "Actividad tensioactiva"
+  },
+  "profiles": [
+    {
+      "key": "biocontrol",
+      "title": "Biocontrol microbiano agrícola",
+      "functions": [
+        "antifungico",
+        "antibacteriano"
+      ],
+      "interpretation": "Repertorio asociado a antagonismo microbiano; justifica investigar interacciones con fitopatógenos en condiciones apropiadas.",
+      "next_step": "Contrastar actividad biológica publicada o medida en la cepa y verificar su pertinencia agrícola."
+    },
+    {
+      "key": "vegetal",
+      "title": "Interacciones benéficas con plantas",
+      "functions": [
+        "respuesta_vegetal",
+        "hierro"
+      ],
+      "interpretation": "Hipótesis de señalización vegetal y/o competencia por hierro. No equivale a promoción de crecimiento o biofertilización demostrada.",
+      "next_step": "Evaluar rasgos de interacción vegetal y complementar la anotación funcional."
+    },
+    {
+      "key": "biosurfactantes",
+      "title": "Biosurfactantes y bioprocesos",
+      "functions": [
+        "superficie"
+      ],
+      "interpretation": "Indicio de capacidad biosintética asociada a moléculas tensioactivas; rendimiento y viabilidad del proceso desconocidos.",
+      "next_step": "Confirmar identidad química y propiedades fisicoquímicas antes de valorar aplicaciones."
+    },
+    {
+      "key": "insectos",
+      "title": "Control de insectos plaga",
+      "functions": [],
+      "interpretation": "El catálogo actual no permite inferir actividad insecticida ni eficacia frente a insectos.",
+      "next_step": "Requiere un módulo específico, evidencias funcionales y revisión de bioseguridad."
+    },
+    {
+      "key": "enzimas",
+      "title": "Enzimas y nutrición vegetal",
+      "functions": [],
+      "interpretation": "La minería de BGCs no caracteriza suficientemente enzimas industriales, fijación de nitrógeno ni solubilización de fósforo.",
+      "next_step": "Complementar con anotación funcional y análisis de rutas metabólicas."
+    }
+  ]
+}

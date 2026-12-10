@@ -1,0 +1,201 @@
+{
+  "version": "1.0.0",
+  "scope": "Catálogo inicial de familias de Bacillus; no exhaustivo. Accesiones versionadas observadas en KCB 4.0 de DMW1. No implica curación de cada gen o estructura.",
+  "entries": [
+    {
+      "key": "surfactina",
+      "name": "Surfactina",
+      "mibig_ids": [
+        "BGC0000433.5"
+      ],
+      "classes": [
+        "nrps"
+      ],
+      "functions": [
+        "superficie",
+        "respuesta_vegetal"
+      ],
+      "mechanism": "Lipopéptido anfifílico con propiedades tensioactivas y efectos de señalización vegetal descritos en otras cepas.",
+      "references": [
+        "FAN2018",
+        "SURF2022"
+      ]
+    },
+    {
+      "key": "fengicina",
+      "name": "Familia fengicina / plipastatina",
+      "mibig_ids": [
+        "BGC0001095.5",
+        "BGC0000407.5"
+      ],
+      "classes": [
+        "nrps"
+      ],
+      "functions": [
+        "antifungico"
+      ],
+      "mechanism": "Lipopéptidos asociados con antagonismo frente a hongos; las coincidencias no distinguen inequívocamente variantes.",
+      "references": [
+        "FAN2018"
+      ]
+    },
+    {
+      "key": "iturina",
+      "name": "Familia iturina (incl. bacilomicina D y micosubtilina)",
+      "mibig_ids": [
+        "BGC0001090.5",
+        "BGC0001103.5",
+        "BGC0001098.5"
+      ],
+      "classes": [
+        "nrps"
+      ],
+      "functions": [
+        "antifungico"
+      ],
+      "mechanism": "Lipopéptidos asociados con alteraciones de membranas fúngicas. Variantes relacionadas se agrupan como una hipótesis.",
+      "references": [
+        "FAN2018"
+      ]
+    },
+    {
+      "key": "macrolactina",
+      "name": "Macrolactinas",
+      "mibig_ids": [
+        "BGC0000181.5",
+        "BGC0001383.3"
+      ],
+      "classes": [
+        "transat-pks",
+        "t1pks",
+        "pks-like"
+      ],
+      "functions": [
+        "antibacteriano"
+      ],
+      "mechanism": "Policétidos con actividad antimicrobiana descrita en otros bacilos.",
+      "references": [
+        "FAN2018"
+      ]
+    },
+    {
+      "key": "bacilaeno",
+      "name": "Bacilaeno",
+      "mibig_ids": [
+        "BGC0001089.5"
+      ],
+      "classes": [
+        "transat-pks",
+        "t1pks"
+      ],
+      "functions": [
+        "antibacteriano"
+      ],
+      "mechanism": "Policétido asociado con antagonismo bacteriano.",
+      "references": [
+        "FAN2018"
+      ]
+    },
+    {
+      "key": "difficidina",
+      "name": "Difficidina",
+      "mibig_ids": [
+        "BGC0000176.5"
+      ],
+      "classes": [
+        "transat-pks",
+        "t1pks"
+      ],
+      "functions": [
+        "antibacteriano"
+      ],
+      "mechanism": "Policétido asociado con antagonismo bacteriano.",
+      "references": [
+        "FAN2018"
+      ]
+    },
+    {
+      "key": "bacilibactina",
+      "name": "Bacilibactina",
+      "mibig_ids": [
+        "BGC0000309.5",
+        "BGC0002695.2",
+        "BGC0001185.5"
+      ],
+      "classes": [
+        "nrps",
+        "nrp-metallophore",
+        "siderophore"
+      ],
+      "functions": [
+        "hierro"
+      ],
+      "mechanism": "Sideróforo asociado con captación de hierro y competencia por este recurso. No demuestra fertilización.",
+      "references": [
+        "FAN2018"
+      ]
+    },
+    {
+      "key": "bacilisina",
+      "name": "Bacilisina",
+      "mibig_ids": [
+        "BGC0001184.4",
+        "BGC0000888.5"
+      ],
+      "classes": [
+        "other",
+        "nrps",
+        "nrps-like"
+      ],
+      "functions": [
+        "antibacteriano",
+        "antifungico"
+      ],
+      "mechanism": "Dipéptido antimicrobiano; se ha descrito inhibición de glucosamina-6-fosfato sintasa.",
+      "references": [
+        "BAC2022",
+        "FAN2018"
+      ]
+    },
+    {
+      "key": "amilociclicina",
+      "name": "Amilociclicina",
+      "mibig_ids": [
+        "BGC0000616.4"
+      ],
+      "classes": [
+        "ripp-like",
+        "bacteriocin",
+        "circular-bacteriocin"
+      ],
+      "functions": [
+        "antibacteriano"
+      ],
+      "mechanism": "Bacteriocina circular con actividad antibacteriana descrita en FZB42.",
+      "references": [
+        "SCHOLZ2014"
+      ]
+    },
+    {
+      "key": "lantipeptidos",
+      "name": "Familia subtilina / ericina / entianina",
+      "mibig_ids": [
+        "BGC0000559.4",
+        "BGC0000511.5",
+        "BGC0000506.4"
+      ],
+      "classes": [
+        "lanthipeptide-class-i",
+        "lanthipeptide"
+      ],
+      "functions": [
+        "antibacteriano"
+      ],
+      "mechanism": "Péptidos ribosomales modificados con actividad contra bacterias descrita en la literatura; identidad de variante no resuelta.",
+      "references": [
+        "STEIN2002",
+        "ENT2011"
+      ]
+    }
+  ]
+}

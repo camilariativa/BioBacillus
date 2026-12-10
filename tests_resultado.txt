@@ -1,0 +1,96 @@
+test_curated_id_not_product_name (__main__.FunctionalTests.test_curated_id_not_product_name) ... ok
+test_duplicate_family_and_profile_count (__main__.FunctionalTests.test_duplicate_family_and_profile_count) ... ok
+test_no_experimental_claim_and_exports (__main__.FunctionalTests.test_no_experimental_claim_and_exports) ... ok
+test_no_inference_for_wrong_class_or_version (__main__.FunctionalTests.test_no_inference_for_wrong_class_or_version) ... ok
+test_no_match_no_arts_claim (__main__.FunctionalTests.test_no_match_no_arts_claim) ... ok
+test_partial_region_never_accepted (__main__.FunctionalTests.test_partial_region_never_accepted) ... ok
+test_rank_and_coordinates_gate (__main__.FunctionalTests.test_rank_and_coordinates_gate) ... ok
+test_weak_and_missing_kcb (__main__.FunctionalTests.test_weak_and_missing_kcb) ... ok
+test_adapter_two_contigs_and_cds (__main__.IntegrationTests.test_adapter_two_contigs_and_cds) ... /mnt/data/BioBacillus_v1_2_0/biobacillus_pipeline_3.py:302: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpr6valq2x/antismash_out/genome.gbk' mode='rt' encoding='utf-8'>
+  original=gbks[0]; records=list(SeqIO.parse(original,"genbank"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/BioBacillus_v1_2_0/biobacillus_pipeline_3.py:328: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpr6valq2x/adapted.gbk' mode='rt' encoding='utf-8'>
+  roundtrip=list(SeqIO.parse(destination,"genbank"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/BioBacillus_v1_2_0/tests_biobacillus.py:153: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpr6valq2x/adapted.gbk' mode='rt' encoding='utf-8'>
+  self.assertEqual(sum(f.type=='cluster' for r in SeqIO.parse(target,'genbank') for f in r.features),12)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_arts_bad_coordinate (__main__.IntegrationTests.test_arts_bad_coordinate) ... ok
+test_arts_bad_schema (__main__.IntegrationTests.test_arts_bad_schema) ... ok
+test_arts_invalid_phylogeny_is_not_na (__main__.IntegrationTests.test_arts_invalid_phylogeny_is_not_na) ... ok
+test_arts_na_preserves_duplication_and_occurrence (__main__.IntegrationTests.test_arts_na_preserves_duplication_and_occurrence) ... ok
+test_arts_na_without_duplication_not_positive (__main__.IntegrationTests.test_arts_na_without_duplication_not_positive) ... ok
+test_arts_output_precreated (__main__.IntegrationTests.test_arts_output_precreated) ... [WARN] ARTS JSON: 'seqs'
+[INFO] ARTS rápido: filogenía no solicitada.
+[WARN] ARTS: no se localizó HMM de resistencia; criterio no confirmado.
+[EJECUTANDO ARTS] conda run --no-capture-output -n arts python -u /tmp/tmp_8qupoi7/arts.py /tmp/tmp_8qupoi7/new_run/arts_compatible.gbk /tmp/tmp_8qupoi7/refs/ -rd /tmp/tmp_8qupoi7/new_run/arts_out/ -cpu 4 -opt kres
+Records: 1; CDS features: 3; Clusters: 12
+SUCCESS! job finished
+ok
+test_arts_synthetic_trace (__main__.IntegrationTests.test_arts_synthetic_trace) ... ok
+test_arts_tsv_only (__main__.IntegrationTests.test_arts_tsv_only) ... ok
+test_bigscape_exact_ids (__main__.IntegrationTests.test_bigscape_exact_ids) ... ok
+test_bigscape_multiple_cutoffs (__main__.IntegrationTests.test_bigscape_multiple_cutoffs) ... ok
+test_bigscape_no_artificial_families (__main__.IntegrationTests.test_bigscape_no_artificial_families) ... ok
+test_duplicate_type_panel (__main__.IntegrationTests.test_duplicate_type_panel) ... ok
+test_evidence_exports_and_html (__main__.IntegrationTests.test_evidence_exports_and_html) ... ok
+test_explicit_arts_modes (__main__.IntegrationTests.test_explicit_arts_modes) ... ok
+test_fasta_duplicate_rejected (__main__.IntegrationTests.test_fasta_duplicate_rejected) ... ok
+test_integration_status_not_success_for_missing_arts (__main__.IntegrationTests.test_integration_status_not_success_for_missing_arts) ... ok
+test_missing_arts_no_priority (__main__.IntegrationTests.test_missing_arts_no_priority) ... ok
+test_missing_not_zero (__main__.IntegrationTests.test_missing_not_zero) ... ok
+test_modes_command_options (__main__.IntegrationTests.test_modes_command_options) ... [INFO] Reporte PDF generado exitosamente en: /tmp/tmpknktbp9i/Reporte_BioBacillus.pdf
+[INFO] ARTS rápido: filogenía no solicitada.
+[WARN] ARTS: no se localizó HMM de resistencia; criterio no confirmado.
+[EJECUTANDO ARTS] conda run --no-capture-output -n arts python -u /tmp/tmpoefiusn0/arts.py /tmp/tmpoefiusn0/rapido/arts_compatible.gbk /tmp/tmpoefiusn0/refs/ -rd /tmp/tmpoefiusn0/rapido/arts_out/ -cpu 4 -opt kres
+Records: 1; CDS features: 3; Clusters: 12
+SUCCESS! job finished
+[WARN] ARTS: no se localizó HMM de resistencia; criterio no confirmado.
+[EJECUTANDO ARTS] conda run --no-capture-output -n arts python -u /tmp/tmpoefiusn0/arts.py /tmp/tmpoefiusn0/exhaustivo/arts_compatible.gbk /tmp/tmpoefiusn0/refs/ -rd /tmp/tmpoefiusn0/exhaustivo/arts_out/ -cpu 4 -opt kres,phyl
+Records: 1; CDS features: 3; Clusters: 12
+SUCCESS! job finished
+ok
+test_multihits (__main__.IntegrationTests.test_multihits) ... ok
+test_tax_ambiguity (__main__.IntegrationTests.test_tax_ambiguity) ... ok
+test_type_panel_historical_dsm7 (__main__.IntegrationTests.test_type_panel_historical_dsm7) ... ok
+test_type_panel_unique_and_incomplete (__main__.IntegrationTests.test_type_panel_unique_and_incomplete) ... ok
+test_v114_audit_no_relabel (__main__.IntegrationTests.test_v114_audit_no_relabel) ... ok
+test_v114_html_primary_panel (__main__.IntegrationTests.test_v114_html_primary_panel) ... ok
+test_v114_primary_not_top_reference (__main__.IntegrationTests.test_v114_primary_not_top_reference) ... ok
+test_web_rejects_exhaustive_without_identity (__main__.IntegrationTests.test_web_rejects_exhaustive_without_identity) ... skipped 'Flask no instalado en el entorno de pruebas'
+
+----------------------------------------------------------------------
+Ran 36 tests in 1.574s
+
+OK (skipped=1)
+[WARN] Mapa genómico omitido: identificadores de contigs no resueltos en FASTA.
+[INFO] Reporte PDF generado exitosamente en: /tmp/tmp69x0i6iz/report.pdf
+/opt/pyvenv/lib/python3.13/site-packages/Bio/SeqIO/InsdcIO.py:404: BiopythonWarning: Feature qualifier key 'candidate_cluster_numbers' is longer than maximum length specified by standard (20 characters).
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/Bio/SeqIO/InsdcIO.py:404: BiopythonWarning: Feature qualifier key 'candidate_cluster_number' is longer than maximum length specified by standard (20 characters).
+  warnings.warn(
+Adaptador: 3820 CDS y 15 regiones; secuencias y CDS idénticos en round-trip.
+Integración real rapido: 189 KCB, 15 GCF, 535 core, 53 asociaciones core nativas, 8 HMM regionales, 34 filas resumen HMM / 43 asociaciones modelo-CDS, 3 candidatos.
+Advertencias de matriz: 0
+Panel cepas tipo del análisis reutilizado: [{'accession': 'GCF_000196735.1', 'species': 'Bacillus amyloliquefaciens', 'ani': None, 'af': None, 'status': 'sin_resultado', 'reference_name': None, 'accession_observed': None, 'version_status': 'sin_resultado'}, {'accession': 'GCF_001267695.1', 'species': 'Bacillus velezensis', 'ani': None, 'af': None, 'status': 'sin_resultado', 'reference_name': None, 'accession_observed': None, 'version_status': 'sin_resultado'}, {'accession': 'GCF_000262045.1', 'species': 'Bacillus siamensis', 'ani': None, 'af': None, 'status': 'sin_resultado', 'reference_name': None, 'accession_observed': None, 'version_status': 'sin_resultado'}]
+Versiones observadas: {'antiSMASH': '8.0.4', 'BiG-SCAPE': '2.0.3', 'FastANI': None, 'ARTS': None}
+[INFO] Reporte PDF generado exitosamente en: /tmp/bb120/reg_quick_final/Reporte_BioBacillus.pdf
+Estado de integración: {'FastANI': 'resultados_disponibles', 'antiSMASH': 'regiones_recuperadas', 'MIBiG': 'verificado', 'BiG-SCAPE': 'verificado', 'ARTS_ejecucion': 'exportado_log_verificado', 'ARTS_integracion': 'verificado', 'ARTS_filogenia': 'no_evaluada', 'ARTS_organismo': 'no_suministrado', 'priorizacion': 'suspendida'}
+HTML y PDF generados. FASTA reconstruido desde GBK únicamente para prueba de reporte.
+VALIDACIÓN DMW1: OK. No se reejecutaron herramientas externas.
+Interpretación funcional: 189 hits revisados, 8 regiones con asociaciones, 10 familias/región, 6 regiones exploratorias. OK.
+/opt/pyvenv/lib/python3.13/site-packages/Bio/SeqIO/InsdcIO.py:404: BiopythonWarning: Feature qualifier key 'candidate_cluster_numbers' is longer than maximum length specified by standard (20 characters).
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/Bio/SeqIO/InsdcIO.py:404: BiopythonWarning: Feature qualifier key 'candidate_cluster_number' is longer than maximum length specified by standard (20 characters).
+  warnings.warn(
+Adaptador: 3820 CDS y 15 regiones; secuencias y CDS idénticos en round-trip.
+Integración real exhaustivo: 189 KCB, 15 GCF, 535 core, 53 asociaciones core nativas, 8 HMM regionales, 34 filas resumen HMM / 43 asociaciones modelo-CDS, 4 candidatos.
+Advertencias de matriz: 29864
+Panel cepas tipo del análisis reutilizado: [{'accession': 'GCF_000196735.1', 'species': 'Bacillus amyloliquefaciens', 'ani': None, 'af': None, 'status': 'sin_resultado', 'reference_name': None, 'accession_observed': None, 'version_status': 'sin_resultado'}, {'accession': 'GCF_001267695.1', 'species': 'Bacillus velezensis', 'ani': None, 'af': None, 'status': 'sin_resultado', 'reference_name': None, 'accession_observed': None, 'version_status': 'sin_resultado'}, {'accession': 'GCF_000262045.1', 'species': 'Bacillus siamensis', 'ani': None, 'af': None, 'status': 'sin_resultado', 'reference_name': None, 'accession_observed': None, 'version_status': 'sin_resultado'}]
+Versiones observadas: {'antiSMASH': '8.0.4', 'BiG-SCAPE': '2.0.3', 'FastANI': None, 'ARTS': None}
+[INFO] Reporte PDF generado exitosamente en: /tmp/bb120/reg_full_final/Reporte_BioBacillus.pdf
+Estado de integración: {'FastANI': 'resultados_disponibles', 'antiSMASH': 'regiones_recuperadas', 'MIBiG': 'verificado', 'BiG-SCAPE': 'verificado', 'ARTS_ejecucion': 'exportado_log_verificado', 'ARTS_integracion': 'verificado', 'ARTS_filogenia': 'evaluada_QC_pendiente', 'ARTS_organismo': 'no_suministrado', 'priorizacion': 'suspendida'}
+HTML y PDF generados. FASTA reconstruido desde GBK únicamente para prueba de reporte.
+VALIDACIÓN DMW1: OK. No se reejecutaron herramientas externas.
+Interpretación funcional: 189 hits revisados, 8 regiones con asociaciones, 10 familias/región, 6 regiones exploratorias. OK.

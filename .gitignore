@@ -1,0 +1,91 @@
+# BioBacillus v1.2.0
+# Archivos excluidos del repositorio
+
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+
+
+# Entornos virtuales y Conda
+.env
+.env.*
+.venv/
+venv/
+miniforge3/
+miniconda3/
+anaconda3/
+
+
+# Genomas y referencias
+referencias_bacillus/
+*.fasta
+*.fna
+*.faa
+*.fastq
+*.fastq.gz
+*.gbk
+*.gbff
+
+
+# Entradas y resultados de BioBacillus
+uploads_web/
+ejecuciones_web/
+auditoria_refs*/
+reintegracion_v*/
+antismash_out/
+bigscape_out/
+arts_out/
+
+
+# Bases de datos locales
+databases/
+reference/
+*.hmm
+*.dmnd
+*.sqlite
+*.db
+
+
+# Respaldos de versiones anteriores
+respaldo*/
+backup*/
+
+
+# Registros y archivos temporales
+*.log
+*.tmp
+*.temp
+*.bak
+tmp/
+temp/
+
+
+# Archivos comprimidos
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+
+# Editores de código
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+# Credenciales
+credentials.json
+secrets.json
+*.pem
+*.key
